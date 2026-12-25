@@ -1,0 +1,23 @@
+{
+ "name": "SA Broking Marketing",
+ "short_name": "SA Broking",
+ "description": "Websites from R3,000 and monthly marketing from R3,500. Web design, branding, social media and motion videos from Krugersdorp for businesses across South Africa.",
+ "start_url": "/",
+ "display": "browser",
+ "lang": "en-ZA",
+ "background_color": "#ffffff",
+ "theme_color": "#101010",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
